@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "238981756498",
+    "firebase_url": "https://monitor-sampah-734f6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "monitor-sampah-734f6",
+    "storage_bucket": "monitor-sampah-734f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238981756498:android:369ed7235dfb2070f4918b",
+        "android_client_info": {
+          "package_name": "com.example.monitorsampah"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "238981756498-076ppaqquh72l6figt86l3idrhfnj8vj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.monitorsampah",
+            "certificate_hash": "46ce93a3c4e4f9c9d7aceb75d1b80b152fcf9291"
+          }
+        },
+        {
+          "client_id": "238981756498-92o0eiftm6jurkgteidtgpmi1frlq9bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMsMVE2s8yWcg9eCr-sXqmU_4IRKQaiik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "238981756498-92o0eiftm6jurkgteidtgpmi1frlq9bd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "238981756498-h7edhkvhbg8a0nl8kd88f6i5ave12ffu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.monitorsampah"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
